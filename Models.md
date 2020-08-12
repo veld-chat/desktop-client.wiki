@@ -22,6 +22,14 @@ Note: at least one value needs to be set for it to render anything.
 | ---      | ---    | --- |
 | content? | string | Message content |
 | embed?   | Embed  | Embed |
+| mentions | snowflake[] | list of users mentioned by this message
+| user     | User   | author of the message
+
+### MessageCreateArgs
+| Name     | Type   | Description
+| ---      | ---    | --- |
+| content? | string | Message content |
+| embed?   | Embed  | Embed |
 
 Note: either content or embed need to be supplied.
 
@@ -29,7 +37,7 @@ Note: either content or embed need to be supplied.
 | Name          | Type        | Description
 | ---           | ---         | --- |
 | id            | snowflake   | unique id of the user¹
-| avatar?       | URI         | avatar URL
+| avatarUrl?    | URI         | avatar URL
 | name          | string      | username, defaults to anon-{id}
 | bot           | boolean     | value whether user is a bot
 
