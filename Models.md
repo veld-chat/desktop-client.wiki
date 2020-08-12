@@ -3,6 +3,7 @@
 | --- | --- | --- |
 | content? | string | Message content |
 | embed?   | Embed  | Embed |
+
 Note: either content or embed need to be supplied.
 
 ## Embed
@@ -15,6 +16,7 @@ Note: either content or embed need to be supplied.
 | footer?       | string      | footer text
 | imageUrl?     | URI         | tiny image on the right top corner
 | thumbnailUrl? | URI         | large image on the bottom
+
 Note: at least one value needs to be set for it to render anything.
 
 ### EmbedAuthor
