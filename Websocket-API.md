@@ -2,8 +2,8 @@ Receive events
 | Opcode | Type | Description |
 | --- | --- | --- |
 |usr-msg | [Message](https://github.com/velddev/node-chat-server/wiki/Models#message) | message creations event
-|sys-join | User | user join event
-|sys-leave | User | user leave event
+|sys-join | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user join event
+|sys-leave | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user leave event
 |sys-error | string | error, ratelimit, etc.
 |usr-typ | User | user starts typing
 |ready | Ready | you joined the room
@@ -13,5 +13,5 @@ Send events
 | Opcode | Type | Description |
 | --- | --- | --- |
 |usr-msg | MessageCreate | message creations event
-|usr-typ | User | user starts typing
+|usr-typ | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user starts typing
 |login | LoginPayload | you joined the room
