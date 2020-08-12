@@ -5,7 +5,7 @@ Receive events
 |sys-join | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user join event
 |sys-leave | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user leave event
 |sys-error | string | error, ratelimit, etc.
-|usr-typ | User | user starts typing
+|usr-typ | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user starts typing
 |ready | Ready | you joined the room
 |sys-commands | string[] |get all current registered commands (only serverside now)
 
