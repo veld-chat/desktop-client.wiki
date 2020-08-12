@@ -1,7 +1,7 @@
 Receive events
 | Opcode | Type | Description |
 | --- | --- | --- |
-|usr-msg | Message | message creations event
+|usr-msg | [Message](https://github.com/velddev/node-chat-server/wiki/Models#message) | message creations event
 |sys-join | User | user join event
 |sys-leave | User | user leave event
 |sys-error | string | error, ratelimit, etc.
