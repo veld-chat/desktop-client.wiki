@@ -33,6 +33,13 @@ Note: at least one value needs to be set for it to render anything.
 
 Note: either content or embed need to be supplied.
 
+## Ready
+| Name          | Type        | Description
+| ---           | ---         | --- |
+| user          | User        | current logged in user
+| members       | User[]      | all users in the room right now
+| token         | Token       | your token, or a brand new token if you're a new account
+
 ## User
 | Name          | Type        | Description
 | ---           | ---         | --- |
