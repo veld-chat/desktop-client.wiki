@@ -1,11 +1,3 @@
-## Message
-| Name | Type | Description
-| --- | --- | --- |
-| content? | string | Message content |
-| embed?   | Embed  | Embed |
-
-Note: either content or embed need to be supplied.
-
 ## Embed
 | Name          | Type        | Description
 | ---           | ---         | --- |
@@ -24,3 +16,21 @@ Note: at least one value needs to be set for it to render anything.
 | ---           | ---         | --- |
 | value         | string      | author text
 | iconUrl?      | string      | icon URL
+
+## Message
+| Name     | Type   | Description
+| ---      | ---    | --- |
+| content? | string | Message content |
+| embed?   | Embed  | Embed |
+
+Note: either content or embed need to be supplied.
+
+## User
+| Name          | Type        | Description
+| ---           | ---         | --- |
+| id            | snowflake   | unique id of the user¹
+| avatar?       | URI         | avatar URL
+| name          | string      | username, defaults to anon-{id}
+| bot           | boolean     | value whether user is a bot
+
+¹ Pre-documented, right now it sends a `string` with the socket ID
