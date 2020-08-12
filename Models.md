@@ -40,6 +40,14 @@ Note: either content or embed need to be supplied.
 | members       | User[]      | all users in the room right now
 | token         | Token       | your token, or a brand new token if you're a new account
 
+### LoginPayload
+| Name          | Type        | Description
+| ---           | ---         | --- |
+| token         | Token       | token of the account you want to log into, explicitly set it to `null` if you want to create a new account.
+| bot?          | boolean¹     | flag whether the user should log in as a bot.
+
+¹ If a user with this token is already connected, this flag will be ignored.
+
 ## User
 | Name          | Type        | Description
 | ---           | ---         | --- |
