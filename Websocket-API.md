@@ -1,11 +1,13 @@
 Receive events
 | Opcode | Type | Description |
 | --- | --- | --- |
-|usr-msg | [Message](https://github.com/velddev/node-chat-server/wiki/Models#message) | message creations event
-|sys-join | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user join event
-|sys-leave | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user leave event
+|channel:create | Channel | channel was created, or user joined channel
+|channel:delete | Channel | channel was deleted, or current user was removed
+|member:create | MemberEvent | member joins the channel
+|member:delete | MemberEvent | member leaves the channel 
+|message:create | [Message](https://github.com/velddev/node-chat-server/wiki/Models#message) | message creations event
 |sys-error | string | error, ratelimit, etc.
-|usr-typ | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user starts typing
+|user:typing | [User](https://github.com/velddev/node-chat-server/wiki/Models#user) | user starts typing
 |ready | Ready | you joined the room
 |sys-commands | string[] |get all current registered commands (only serverside now)
 
