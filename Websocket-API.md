@@ -25,7 +25,14 @@ Send events
 ## WebSocket protocol
 The new WebSocket protocol no longer allows any send events with the exception of the initial authorization call.
 
-Now that events are going through a websocket, 
+Now that events are going through a WebSocket, data is contained in a payload rather than a single object.
+
+```ts
+{
+  t: number,
+  d: T
+}
+```
 
 ## Send Event(s)
 | OP | Opcode name | Data Type | Description | 
